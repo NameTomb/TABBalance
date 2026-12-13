@@ -5,6 +5,9 @@ A lightweight, config-driven stat editor for **They Are Billions v1.0.14.29 (64-
 No file replacement, no save editing — values are rewritten in memory at startup,
 and re-applied automatically after loading a save or starting a new game.
 
+> **版本说明**：v2.0 是一次过渡发布的版本号，已废弃。从本版起统一使用 v1.x，
+> 与"只做缺陷修复、参数补全"的定位保持一致。当前版本 **v1.2**，后续按 1.3、1.4 递增。
+
 ## What it does
 
 - **594 tunable values** covering units, buildings, zombies, attack commands and research.

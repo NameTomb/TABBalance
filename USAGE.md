@@ -2,6 +2,9 @@ TABBalance — Stat Editor for They Are Billions
 ================================================
 Version 2.0 | Game version 1.0.14.29 (64-bit) | Windows / .NET Framework 4.6
 
+> **版本说明**：v2.0 是一次过渡发布的版本号，已废弃。从本版起统一使用 v1.x，
+> 与"只做缺陷修复、参数补全"的定位保持一致。当前版本 **v1.2**，后续按 1.3、1.4 递增。
+
 1. What it does
 ------------------------------------------------
 TABBalance edits unit, building, zombie, attack and research values
