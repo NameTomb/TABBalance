@@ -18,7 +18,7 @@ and re-applied automatically after loading a save or starting a new game.
 
 ## Install
 
-1. Download from Releases: `TABBalance_v2.0_CH.zip` (Chinese) or `TABBalance_v2.0_EN.zip` (English).
+1. Download from Releases: `TABBalance_v1.2_CH.zip` (Chinese) or `TABBalance_v1.2_EN.zip` (English).
 2. Extract it anywhere, then run `install.cmd` (or `install.ps1`).
    The installer finds your Steam library automatically.
 3. Launch the game from Steam.
@@ -35,7 +35,7 @@ If you prefer manual install:
     <supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.6" />
   </startup>
   <runtime>
-    <appDomainManagerAssembly value="TABBalanceMod, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null" />
+    <appDomainManagerAssembly value="TABBalanceMod, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null" />
     <appDomainManagerType value="TABBalance.ModAppDomainManager" />
   </runtime>
 </configuration>
