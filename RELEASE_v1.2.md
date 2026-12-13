@@ -9,7 +9,7 @@ First public release.
 - Co-op friendly: works with TABCoopMod, config fingerprint printed in the log
 
 ### Install
-1. Download TABBalance_v1.2.zip below.
+1. Download TABBalance_v1.2_CH.zip below.
 2. Extract and run install.cmd (or install.ps1).
 3. Launch the game from Steam.
 

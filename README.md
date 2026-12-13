@@ -21,7 +21,7 @@ and re-applied automatically after loading a save or starting a new game.
 
 ## Install
 
-1. Download from Releases: `TABBalance_v1.2.zip` (Chinese) or `TABBalance_v1.2_EN.zip` (English).
+1. Download from Releases: `TABBalance_v1.2_CH.zip` (Chinese) or `TABBalance_v1.2_EN.zip` (English).
 2. Extract it anywhere, then run `install.cmd` (or `install.ps1`).
    The installer finds your Steam library automatically.
 3. Launch the game from Steam.

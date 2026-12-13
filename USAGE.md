@@ -19,7 +19,7 @@ your choice, one line per value.
 ------------------------------------------------
 Method A (recommended)
   1. Quit the game completely.
-  2. Download TABBalance_v1.2.zip and extract it anywhere.
+  2. Download TABBalance_v1.2_CH.zip and extract it anywhere.
   3. Run install.cmd from the extracted folder.
   4. Launch the game from Steam.
 
