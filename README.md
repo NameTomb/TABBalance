@@ -7,7 +7,7 @@ and re-applied automatically after loading a save or starting a new game.
 
 ## What it does
 
-- **572 tunable values** covering units, buildings, zombies, attack commands and research.
+- **594 tunable values** covering units, buildings, zombies, attack commands and research.
 - Ships with **4 presets**: vanilla, small player buff, large player buff, small zombie buff.
 - **Pure in-memory edits** — does not touch `ZXRules.dat`, the exe, or your saves.
 - **Self-healing**: the game recalculates values when loading a save; the mod detects
@@ -18,7 +18,7 @@ and re-applied automatically after loading a save or starting a new game.
 
 ## Install
 
-1. Download from Releases: `TABBalance_v1.2_CH.zip` (Chinese) or `TABBalance_v1.2_EN.zip` (English).
+1. Download from Releases: `TABBalance_v1.2.zip` (Chinese) or `TABBalance_v1.2_EN.zip` (English).
 2. Extract it anywhere, then run `install.cmd` (or `install.ps1`).
    The installer finds your Steam library automatically.
 3. Launch the game from Steam.

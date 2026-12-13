@@ -8,7 +8,7 @@ TABBalance edits unit, building, zombie, attack and research values
 in memory while the game runs. Nothing on disk is modified: the exe,
 the saves and ZXRules.dat stay untouched.
 
-It ships with 572 tunable values and 4 presets. You can make the game
+It ships with 594 tunable values and 4 presets. You can make the game
 easier for new players, harder for veterans, or nerf the zombies -
 your choice, one line per value.
 
@@ -16,7 +16,7 @@ your choice, one line per value.
 ------------------------------------------------
 Method A (recommended)
   1. Quit the game completely.
-  2. Download TABBalance_v2.0.zip and extract it anywhere.
+  2. Download TABBalance_v1.2.zip and extract it anywhere.
   3. Run install.cmd from the extracted folder.
   4. Launch the game from Steam.
 
@@ -36,7 +36,7 @@ Method C (manual)
     <supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.6" />
   </startup>
   <runtime>
-    <appDomainManagerAssembly value="TABBalanceMod, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null" />
+    <appDomainManagerAssembly value="TABBalanceMod, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null" />
     <appDomainManagerType value="TABBalance.ModAppDomainManager" />
   </runtime>
 </configuration>
@@ -140,7 +140,7 @@ patching, no save editing.
 10. Files
 ------------------------------------------------
   TABBalanceMod.dll    the mod (about 19 KB)
-  TABBalance.cfg       572 values with comments
+  TABBalance.cfg       594 values with comments
   TABBalance.cfg (presets)  four ready-to-use configs
   install.ps1 / uninstall.ps1 / *.cmd
   USAGE.md             this document
